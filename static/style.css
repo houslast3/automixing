@@ -1,0 +1,77 @@
+:root{--bg:#0e0f12;--bg2:#171921;--fg:#e6e6e6;--muted:#9aa3b2;--accent:#4ea1ff;--accent2:#00d0b3;--danger:#ff4e4e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Segoe UI,Roboto,Arial,sans-serif}
+header{padding:16px 24px;background:linear-gradient(90deg,var(--bg2),#101318);border-bottom:1px solid #1f2330}
+h1{margin:0 0 6px}
+main{padding:20px;max-width:1100px;margin:0 auto}
+section{background:var(--bg2);border:1px solid #1f2330;border-radius:12px;padding:16px;margin-bottom:18px}
+#dropzone{border:2px dashed #2b3242;border-radius:12px;padding:28px;text-align:center;color:var(--muted);cursor:pointer;transition:.2s}
+#dropzone:hover{border-color:var(--accent);color:var(--fg)}
+#fileInput{display:none}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+button{background:#1f2432;color:var(--fg);border:1px solid #2b3242;border-radius:8px;padding:10px 14px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+#trackList{display:grid;grid-template-columns:1fr;gap:10px}
+.track{display:grid;grid-template-columns:220px 150px 1fr 70px 70px;gap:10px;align-items:center;background:#11141a;border:1px solid #1d2230;padding:10px;border-radius:10px}
+.track .name{overflow:hidden;text-overflow:ellipsis}
+.track input[type=range]{width:100%}
+.badge{padding:4px 8px;border-radius:14px;background:#1e2432;color:var(--muted);font-size:12px}
+.badge.select{background:#202638}
+.mute{background:#2a1a1a}
+.solo{background:#1a2a1a}
+.link{color:var(--accent)}
+#loadingOverlay{
+  position: fixed; inset: 0; background: rgba(0,0,0,0.6);
+  display: flex; align-items: center; justify-content: center; flex-direction: column;
+  z-index: 1000; color: #e0e6f0;
+}
+.spinner{
+  width: 48px; height: 48px; border: 4px solid #2b3242; border-top-color: #4ea1ff; border-radius: 50%;
+  animation: spin 1s linear infinite; margin-bottom: 12px;
+}
+@keyframes spin{ to { transform: rotate(360deg); } }
+.loading-text{ font-size: 14px; opacity: 0.9; }
+
+#debugLog{
+  background: #1c2230; color: #9fb3c8; padding: 12px; border-radius: 8px; max-height: 220px; overflow: auto;
+  border: 1px solid #2b3242; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+.delete-btn{
+  background: transparent;
+  color: #ff6b6b;
+  border: none;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+.delete-btn:hover{
+  color: #ff3b3b;
+}
+button.danger{
+  background: #b00020;
+  color: #fff;
+}
+button.danger:hover{
+  background: #cf0026;
+}
+
+/* ===== Novos estilos para o layout reorganizado ===== */
+.app-header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.app-header .brand .subtitle{margin:0;color:var(--muted);font-size:14px}
+.app-header .quick-actions{display:flex;gap:10px;flex-wrap:wrap}
+
+.layout{display:grid;grid-template-columns:320px 1fr;gap:20px}
+.sidebar{display:flex;flex-direction:column;gap:18px}
+.content{display:flex;flex-direction:column;gap:18px}
+
+.card-header{font-weight:600;margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid #222839;color:#c9d4e3}
+.card-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+/* Pequeno realce visual para cards */
+.card{box-shadow:0 0 0 1px rgba(20,25,35,.2), 0 10px 24px rgba(0,0,0,.18)}
+
+/* Responsividade */
+@media (max-width: 980px){
+  .layout{grid-template-columns:1fr}
+}

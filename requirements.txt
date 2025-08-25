@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pydub
+numpy
+scipy
+pyloudnorm
+python-multipart
+audioop-lts

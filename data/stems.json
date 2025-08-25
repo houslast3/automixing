@@ -1,0 +1,96 @@
+{
+  "stems": [
+    {
+      "filename": "filhos da vida_bass dist.wav",
+      "path": "data\\uploads\\filhos da vida_bass dist.wav",
+      "type": "bass",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "filename": "filhos da vida_bass.wav",
+      "path": "data\\uploads\\filhos da vida_bass.wav",
+      "type": "bass",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "filename": "filhos da vida_clap.wav",
+      "path": "data\\uploads\\filhos da vida_clap.wav",
+      "type": "snare",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "filename": "filhos da vida_drums.wav",
+      "path": "data\\uploads\\filhos da vida_drums.wav",
+      "type": "drums",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "filename": "filhos da vida_kick.wav",
+      "path": "data\\uploads\\filhos da vida_kick.wav",
+      "type": "kick",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "filename": "filhos da vida_laed.wav",
+      "path": "data\\uploads\\filhos da vida_laed.wav",
+      "type": "other",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "filename": "filhos da vida_lead.wav",
+      "path": "data\\uploads\\filhos da vida_lead.wav",
+      "type": "lead",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "filename": "filhos da vida_puck lead.wav",
+      "path": "data\\uploads\\filhos da vida_puck lead.wav",
+      "type": "lead",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "filename": "filhos da vida_puck.wav",
+      "path": "data\\uploads\\filhos da vida_puck.wav",
+      "type": "other",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    },
+    {
+      "filename": "filhos da vida_sub.wav",
+      "path": "data\\uploads\\filhos da vida_sub.wav",
+      "type": "bass_sub",
+      "gain_db": 0.0,
+      "mute": false,
+      "solo": false
+    }
+  ],
+  "processed": [
+    "filhos da vida_bass dist.wav",
+    "filhos da vida_bass.wav",
+    "filhos da vida_clap.wav",
+    "filhos da vida_drums.wav",
+    "filhos da vida_kick.wav",
+    "filhos da vida_laed.wav",
+    "filhos da vida_lead.wav",
+    "filhos da vida_puck lead.wav",
+    "filhos da vida_puck.wav",
+    "filhos da vida_sub.wav"
+  ]
+}

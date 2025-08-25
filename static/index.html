@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mix Versão 3 - Web Mixer</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <h1>Mix Versão 3</h1>
+      <p class="subtitle">Organize, processe e masterize seus stems com um clique.</p>
+    </div>
+    <div class="quick-actions">
+      <button id="playAll">Play</button>
+      <button id="stopAll">Stop</button>
+      <button id="pinkNoise">Ruído Rosa: OFF</button>
+      <button id="refreshBtn">Recarregar Lista</button>
+      <button id="btnClearAll" class="danger">Limpar Tudo</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <section id="upload" class="card">
+        <div class="card-header">Upload</div>
+        <p class="muted">Arraste e solte seus arquivos ou clique abaixo:</p>
+        <div id="dropzone">Solte arquivos aqui ou clique para selecionar</div>
+        <input id="fileInput" type="file" multiple accept="audio/*" />
+        <small class="muted">Os tipos de stem serão detectados automaticamente (ex: lead_high).</small>
+      </section>
+
+      <section id="process" class="card">
+        <div class="card-header">Processamento</div>
+        <div class="card-row">
+          <button id="eqBtn" title="Aplica EQ multibanda com ressonância controlada">EQ Multibanda</button>
+          <button id="zipEqBtn" title="Aplica EQ e baixa um ZIP com os stems">EQ + ZIP</button>
+        </div>
+        <div class="card-row">
+          <button id="fullBtn" title="Executa: EQ → Compressão → Stereo → Volume → Limitador">Pipeline Completo</button>
+          <button id="zipFullBtn" title="Executa o pipeline e baixa ZIP">Pipeline + ZIP</button>
+        </div>
+        <hr />
+        <div class="card-row">
+          <button id="mixBtn" title="Gera um mix rápido usando os ganhos atuais">Gerar MIX</button>
+          <a id="mixLink" href="#" download style="display:none;" class="link">Baixar MIX</a>
+        </div>
+        <div class="card-row">
+          <select id="platform" title="Define o alvo de loudness e true peak para master">
+            <option value="generic">Plataforma: Genérica</option>
+            <option value="spotify">Spotify</option>
+            <option value="youtube">YouTube</option>
+            <option value="apple">Apple Music</option>
+          </select>
+          <button id="masterBtn">Masterizar</button>
+          <a id="masterLink" href="#" download style="display:none;" class="link">Baixar MASTER</a>
+        </div>
+      </section>
+    </aside>
+
+    <section class="content">
+      <section id="tracks" class="card">
+        <div class="card-header">Trilhas</div>
+        <div id="trackList"></div>
+      </section>
+
+      <section class="card" id="logs">
+        <div class="card-header">Logs</div>
+        <pre id="debugLog"></pre>
+      </section>
+    </section>
+  </main>
+
+  <div id="loadingOverlay" style="display:none;">
+    <div class="spinner"></div>
+    <div class="loading-text" id="loadingText">Processando...</div>
+  </div>
+
+  <script src="/static/app.js?v=2"></script>
+</body>
+</html>
